@@ -19,9 +19,9 @@ youtube ass subtitle 확장 프로그램이 잘 설치 되었는지 확인합니
 자막을 적용하기 원하는 youtube 영상으로 이동합니다. 이후 주소창 옆의 퍼즐모양의 확장 프로그램 버튼을 클릭 합니다.  
 ![youtube ass subtitle 확장프로그램 클릭](image/usage/extention_tab.png)  
 설치된 확장 프로그램중 youtube ass subtitle 을 클릭합니다.  
-  
 ![자막 파일 로드](image/usage/ass_subtitle_wo_file.png)  
-`파일 선택` 버튼을 클릭합니다. 이후 운영체제의 파일선택 창에서 자막 파일을 선택합니다.  
+subtitle file 아래 `파일 선택` 버튼을 클릭합니다. 이후 운영체제의 파일선택 창에서 자막 파일을 선택합니다.  
+자막에 폰트를 적용하고 싶으신경우 font file 아래 `파일 선택` 버튼을 클릭하고 폰트 파일을 선택합니다. 여러개의 파일을 지정할 수 있습니다.    
 ![자막 파일 로드 완료](image/usage/ass_subtitle_w_file.png)  
 파일 선택이 완료되면 `load subtitle` 버튼이 활성화 됩니다. `load subtitle` 버튼을 클릭하면 자막 파일이 영상에 적용됩니다.  
 ![자막 적용된 영상](image/usage/apply_sub.png)  
